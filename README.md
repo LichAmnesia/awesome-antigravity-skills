@@ -62,6 +62,7 @@ Large multi-skill libraries that install into Antigravity and other agents:
 - [agent-skills by Tech Leads Club](https://github.com/tech-leads-club/agent-skills) - Secure, validated skill registry with a quality gate for professional agents (★ 4.9k, Jul 2026).
 - [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) - The highest-starred skills list in the ecosystem, Claude-flavored but the SKILL.md format carries over (★ 67.9k, Jul 2026).
 - [awesome-skills-cn](https://github.com/lingxling/awesome-skills-cn) - Chinese-community aggregation of 7,000+ skills with tutorials in Chinese (★ 187, Jul 2026).
+- [SocialMediaScraper Research Skills](https://github.com/aistudio12/socialmediascraper-skills) - Provides 20 MIT workflows for source-linked social research, campaign reporting and content briefs; live data needs customer authentication and prepaid API credit (★ 0, Dec 2026).
 
 ## Skills by Category
 
