@@ -122,6 +122,7 @@ Curated picks: individual skills or focused libraries worth installing on their 
 - [Lead Research Assistant](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant) - Identifies and qualifies leads by analyzing your product and searching target companies (part of awesome-claude-skills, ★ 67.9k, Jul 2026).
 - [Domain Name Brainstormer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/domain-name-brainstormer) - Generates domain ideas and checks availability across TLDs (part of awesome-claude-skills, ★ 67.9k, Jul 2026).
 - [Brand Build Skills](https://github.com/rampstackco/claude-skills) - 59-skill library covering the full website lifecycle: brand, design, content, SEO, dev, ops, and growth (★ 465, Jul 2026).
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - GTM skills for AI agents that build B2B prospect lists, enrich and verify contacts, research accounts, and clean CRM records (★ 1, Dec 2026).
 
 ### Communication and Writing
 
