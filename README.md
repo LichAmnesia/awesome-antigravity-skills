@@ -107,6 +107,7 @@ Curated picks: individual skills or focused libraries worth installing on their 
 
 - [context-mode](https://github.com/mksglu/context-mode) - Context-window optimization that sandboxes tool output, persists session memory, and enforces routing (★ 19k, Jul 2026).
 - [lean-ctx](https://github.com/yvgude/lean-ctx) - Session caching, AST-aware compression, and 90+ shell patterns to cut agent token usage (★ 3.3k, Jul 2026).
+- [zragy](https://github.com/zamallrock/zragy) - Clean-room Pure Rust (std-only, zero external crates) Gemini Web relay plugin and Agent Skills that route daily chat at 0 Antigravity tokens with 1-to-1 two-way thread sync and local coding auto-handoff (★ 1, Dec 2026).
 
 ### Workflow and Process
 
