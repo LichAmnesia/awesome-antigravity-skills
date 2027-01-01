@@ -107,6 +107,7 @@ Curated picks: individual skills or focused libraries worth installing on their 
 
 - [context-mode](https://github.com/mksglu/context-mode) - Context-window optimization that sandboxes tool output, persists session memory, and enforces routing (★ 19k, Jul 2026).
 - [lean-ctx](https://github.com/yvgude/lean-ctx) - Session caching, AST-aware compression, and 90+ shell patterns to cut agent token usage (★ 3.3k, Jul 2026).
+- [context-hygiene](https://github.com/threadshare/antigravity-context-hygiene) - Startup context radar and MCP App skill that inspects injected rules, skills, and tool schemas, combines skill suites, scopes skills per workspace, and auto-sleeps idle tools with 1-click undo (★ 0, Jan 2027).
 
 ### Workflow and Process
 
